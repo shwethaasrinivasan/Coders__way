@@ -2,7 +2,7 @@
 """
 Created on Tue Apr 13 17:18:56 2021
 
-@author: Barathwaj Kesavan
+@author: Shwethaa Srinivasan
 """
 
 a=[12,0,39,50,1]
